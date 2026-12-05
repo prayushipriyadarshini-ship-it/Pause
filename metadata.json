@@ -1,0 +1,6 @@
+{
+  "name": "Pause",
+  "description": "Not sure? Pause and check. A free scam checker and safety guide for adults, students and families.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -35,6 +35,3 @@ Pause gives guidance, not a guarantee. It can make mistakes, so when in doubt, c
 ## Future scope
 Regional languages, a browser extension, and live call warnings.
 
-## Links
-- Live app: <paste link>
-- LinkedIn post: <paste link>

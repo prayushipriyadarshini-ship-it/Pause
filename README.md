@@ -1,4 +1,5 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b5a3c03a-00c8-4f98-94c2-fcbec7b3e360" />
+![Uploading Screenshot 2026-12-05 135426.png…]()
+
 # Pause: Not sure? Pause and check.
 
 Built for PromptWars x Quad Bengaluru (Fraud Shield: Fighting AI-Powered Scams).
